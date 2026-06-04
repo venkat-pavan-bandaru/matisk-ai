@@ -205,7 +205,7 @@ Inference verification on 5,000 bridge records:
 The generated project report is available at:
 
 ```text
-outputs/reports/MatRisk_AI_Project_Report.pdf
+MatRisk_AI_Project_Report.pdf
 ```
 
 It includes the aim, objectives, methodology, model results, inference output, conclusion, and selected visuals.
