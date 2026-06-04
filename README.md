@@ -178,27 +178,27 @@ Inference verification on 5,000 bridge records:
 
 ### Bridge Dataset Overview
 
-![Bridge overview](outputs/plots/eda_01_bridge_overview.png)
+![Bridge overview](eda_01_bridge_overview.png)
 
 ### Cross-Validation Comparison
 
-![Cross-validation comparison](outputs/plots/model_01_cv_comparison.png)
+![Cross-validation comparison](model_01_cv_comparison.png)
 
 ### Confusion Matrices
 
-![Confusion matrices](outputs/plots/eval_01_confusion_matrices.png)
+![Confusion matrices](eval_01_confusion_matrices.png)
 
 ### ROC Curves
 
-![ROC curves](outputs/plots/eval_02_roc_curves.png)
+![ROC curves](eval_02_roc_curves.png)
 
 ### Precision-Recall Curves
 
-![Precision-Recall curves](outputs/plots/eval_03_pr_curves.png)
+![Precision-Recall curves](eval_03_pr_curves.png)
 
 ### Feature Importance
 
-![Feature importance](outputs/plots/eval_04_feature_importance.png)
+![Feature importance](eval_04_feature_importance.png)
 
 ## Report
 
